@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Election Commission of India</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Link to the external CSS file -->
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <div class="navbar">
+      <a href="#home" class="logo">
+        <img src="logo.jpeg.webp" alt="Election Commission Logo" height="40" />
+        <span>Election Commission of India</span>
+      </a>
+      <span class="title">भारत निर्वाचन आयोग</span>
+      <span class="title">राष्ट्रीय का त्योहार</span>
+      <div class="help-link">
+        <a href="#contact" class="right">Help</a>
+      </div>
+    </div>
+
+    <!-- Login Section -->
+    <div class="container">
+      <div class="login-box">
+        <h2>Operator Login</h2>
+        <form id="loginForm">
+          <div class="input-group">
+            <label for="username">Username</label>
+            <input
+              type="text"
+              id="username"
+              name="username"
+              placeholder="Enter your username"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Enter your password"
+              required
+            />
+          </div>
+
+          <button type="submit" class="login-btn" id="btn-login">
+            Login <a href="second.html"></a>
+          </button>
+
+          <div class="links">
+            <a href="#" class="forgot-password">Forgot Password?</a>
+            <a href="registration.html" class="register">New Registration</a>
+          </div>
+
+          <p id="error-message"></p>
+        </form>
+      </div>
+    </div>
+
+    <!-- Script for handling form submission -->
+    <script>
+      document
+        .getElementById("loginForm")
+        .addEventListener("submit", function (event) {
+          event.preventDefault();
+          const username = document.getElementById("username").value;
+          const password = document.getElementById("password").value;
+
+          // Basic validation
+          if (username === "" || password === "") {
+            document.getElementById("error-message").textContent =
+              "Please fill in all fields.";
+          } else {
+            // Simulate a successful login
+            document.getElementById("error-message").textContent =
+              "Login successful!";
+            // Redirect or perform other actions here
+          }
+        });
+
+      document
+        .getElementById("btn-login")
+        .addEventListener("click", function () {
+          window.location.href = "second.html"; // Change this to your target HTML file
+        });
+    </script>
+  </body>
+</html>

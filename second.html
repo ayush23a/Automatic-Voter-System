@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voter Verification System</title>
+    <link rel="stylesheet" href="styles2.css" />
+  </head>
+  <body>
+    <!-- Header Section -->
+    <div class="navbar">
+      <div class="navbar-top">
+        <a href="#home" class="logo">
+          <img
+            src="logo.jpeg.webp"
+            alt="Election Commission Logo"
+            height="40"
+          />
+          <span>Election Commission of India</span>
+        </a>
+      </div>
+      <div class="navbar-titles">
+        <span class="title">भारत निर्वाचन आयोग</span>
+        <span class="title">राष्ट्रीय का त्योहार</span>
+      </div>
+    </div>
+
+    <!-- Logout Button -->
+    <div class="logout-container">
+      <button id="loginBtn" class="logout-btn">Logout</button>
+    </div>
+
+    <!-- User Profile Section -->
+    <div class="user-profile" id="userProfile" style="display: none">
+      <img src="assets/default-user.jpg" alt="User Photo" id="profilePic" />
+      <div>
+        <p id="profileName">John Doe</p>
+        <p>ID: <span id="profileID">123456</span></p>
+      </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="logoutModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3>Confirm Logout</h3>
+        <p>Are you sure you want to logout?</p>
+        <button id="submitLogin">Logout</button>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-container">
+      <!-- Left Section - Voter Verification -->
+      <div class="left-section">
+        <h2>Voter Verification</h2>
+        <div class="scanner">
+          <p>Scan Your Voter Card</p>
+          <img src="scanner.jpeg.jpg" alt="Scan Icon" id="scanIcon" />
+          <p class="scan-instruction">Click or hover to scan your voter ID</p>
+        </div>
+
+        <!-- Verification Popup -->
+        <div id="verificationPopup" class="popup">
+          <h3>Voter Verification</h3>
+          <p id="verificationMessage"></p>
+          <div class="verification-icons">
+            <div class="verification-item">
+              <img src="face.png" alt="Face" id="faceVerification" />
+              <span>Facial Recognition</span>
+            </div>
+            <div class="verification-item">
+              <img src="iris.jpeg.jpg" alt="Iris" id="irisVerification" />
+              <span>Iris Scan</span>
+            </div>
+            <div class="verification-item">
+              <img
+                src="fingerprint.png"
+                alt="Fingerprint"
+                id="fingerprintVerification"
+              />
+              <span>Fingerprint</span>
+            </div>
+          </div>
+          <button id="closePopup">Close</button>
+        </div>
+      </div>
+
+      <!-- Right Section - Live Tracking -->
+      <div class="right-section">
+        <h2>Live Voter Tracking</h2>
+        <div class="stats-container">
+          <div class="stat-item">
+            <p class="stat-label">Total Voters:</p>
+            <p class="stat-value" id="totalVoters">910,000,000</p>
+          </div>
+          <div class="stat-item">
+            <p class="stat-label">Voted:</p>
+            <p class="stat-value" id="votedVoters">450,000,000</p>
+          </div>
+          <div class="stat-item">
+            <p class="stat-label">Percentage Voted:</p>
+            <p class="stat-value" id="votePercentage">49.5%</p>
+          </div>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 49.5%"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Section -->
+    <div class="bottom-section">
+      <h2>Election Awareness</h2>
+      <div class="facts-container">
+        <div class="facts-scroll">
+          <div class="facts-track">
+            <p class="fact">
+              India is the world's largest democracy with over 900 million
+              eligible voters.
+            </p>
+            <p class="fact">
+              The Election Commission of India was established on January 25,
+              1950.
+            </p>
+            <p class="fact">
+              Electronic Voting Machines (EVMs) were first introduced in India
+              in 1982.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script2.js"></script>
+  </body>
+</html>

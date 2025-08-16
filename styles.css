@@ -1,0 +1,157 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    /* Add the logo as a background image */
+    background-image: url('logo.jpg.webp');
+    background-size: cover; /* Cover the entire background */
+    background-position: center; /* Center the background image */
+    background-repeat: no-repeat; /* Prevent repeating the image */
+    background-attachment: fixed; /* Fix the background while scrolling */
+    position: relative;
+}
+
+/* Add an overlay to reduce transparency */
+body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.8); /* White overlay with 80% opacity */
+    z-index: -1; /* Place the overlay behind the content */
+}
+
+.navbar {
+    background-color: #0047AB;
+    overflow: hidden;
+    padding: 5px 0; /* Reduced padding for smaller navbar */
+    text-align: center; /* Center-align the content */
+    position: relative; /* Ensure navbar is above the overlay */
+    z-index: 1;
+}
+
+.navbar a {
+    display: inline-block; /* Changed to inline-block for better alignment */
+    color: white;
+    text-align: center;
+    padding: 8px 12px; /* Reduced padding for smaller navbar contents */
+    text-decoration: none;
+    font-size: 16px; /* Reduced font size */
+}
+
+.navbar a:hover {
+    background-color: #003366;
+    color: white;
+}
+
+.navbar .logo {
+    font-weight: bold;
+    font-size: 20px; /* Reduced font size for logo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar .logo img {
+    height: 40px; /* Reduced height of the logo */
+    width: auto; /* Maintain aspect ratio */
+    margin-right: 10px; /* Space between logo and text */
+}
+
+.navbar .right {
+    float: right;
+}
+
+.navbar .title {
+    display: block;
+    font-size: 18px; /* Reduced font size for the additional text */
+    color: white;
+    margin-top: 3px; /* Reduced space between logo and additional text */
+}
+
+.help-link {
+    margin-top: 5px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    position: relative; /* Ensure container is above the overlay */
+    z-index: 1;
+}
+
+.login-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+    font-size: 22px; /* Adjusted font size for heading */
+}
+
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px; /* Adjusted font size for labels */
+}
+
+.input-group input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px; /* Adjusted font size for inputs */
+}
+
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #0047AB;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px; /* Adjusted font size for button */
+}
+
+.login-btn:hover {
+    background-color: #003366;
+}
+
+.links {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between; /* Added space between links */
+}
+
+.links a {
+    color: #0047AB;
+    text-decoration: none;
+    font-size: 14px; /* Adjusted font size for links */
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+#error-message {
+    color: red;
+    margin-top: 10px;
+    font-size: 14px; /* Adjusted font size for error message */
+}
